@@ -25,11 +25,11 @@
 
 ## Economy & Markets
 
-- **Stocks enter correction:** In the worst week since early 2020/2025, the S&P 500 fell about 8.6% (to ~6,910), the Dow about 8.0% and the Nasdaq about 10%. The S&P 500 and Dow closed more than 10% below their records, and the VIX rose above 35.
+- **Stocks enter correction:** The S&P 500 fell about 8.6% (to ~6,910), its worst week since April 2025. The Dow fell about 8.0% (its worst since March 2020) and the Nasdaq about 10%. The S&P 500 and Dow closed more than 10% below their records, and the VIX rose above 35.
 - **AI and chip stocks led the selloff:** The semiconductor index fell about 17% for the week as doubts about AI valuations grew, and Nvidia closed the week down about 23% and more than 45% below its October high.
 - **Fed minutes point to a December rate hike:** Minutes from the October meeting showed most officials see higher rates as needed in December because of inflation worries. Markets now price a quarter-point hike at the Dec 8–9 FOMC as very likely.
 - **Bonds rallied, commodities and crypto fell:** The 10-year Treasury yield fell about 24 basis points to roughly 4.9% as investors sought safety, while oil, gold and Bitcoin all fell sharply (Bitcoin under $60,000).
-- **Week ahead:** Q3 GDP (second estimate) and October PCE inflation are due Wed, Nov 25. Markets are closed Thanksgiving Day and close early Friday, and retailers Walmart and Target beat expectations this week, a sign of consumer resilience.
+- **Consumers hold up; key data ahead:** Walmart and Target beat expectations and October retail sales rose 0.2%. Q3 GDP (second estimate) and October PCE inflation are due Wed, Nov 25, and markets are closed Thanksgiving Day.
 
 *Note: Several figures come from secondary market recaps and may differ slightly from official closing data.*
 
